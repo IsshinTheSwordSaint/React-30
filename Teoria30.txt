@@ -1,0 +1,5 @@
+Plik page.tsx w Next.js (w katalogu app) odpowiada za publiczny interfejs użytkownika (UI) konkretnej ścieżki i jest unikalnym punktem wejścia dla danej podstrony. Bez obecności pliku o dokładnie takiej nazwie, dany adres URL nie będzie dostępny dla użytkownika (serwer zwróci błąd 404), nawet jeśli w folderze będą znajdować się inne komponenty.
+
+Nazewnictwo folderów w strukturze app bezpośrednio definiuje segmenty adresu URL (tzw. App Router). Każdy zagnieżdżony folder staje się kolejną częścią ścieżki, odzwierciedlając strukturę drzewiastą bezpośrednio w przeglądarce.
+
+Przykładowo, jeśli stworzysz folder app/about/, to znajdujący się w nim plik page.tsx będzie dostępny pod adresem twoja-strona.pl/about. Jeśli pójdziesz krok dalej i stworzysz strukturę app/blog/news/page.tsx, plik ten automatycznie obsłuży adres twoja-strona.pl/blog/news.
